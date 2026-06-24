@@ -1,0 +1,156 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #eaf4fb;
+  padding: 30px 20px;
+  color: #333;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 1.8rem;
+  color: #1a5276;
+  background: #d6eaf8;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+@media (max-width: 600px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+}
+
+.section {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #aed6f1;
+}
+
+.section h2 {
+  font-size: 1.1rem;
+  margin-bottom: 16px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #aed6f1;
+  color: #1a5276;
+}
+
+.products {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.product-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background: #f0f8ff;
+  border: 1px solid #aed6f1;
+  border-radius: 6px;
+}
+
+.product-name {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #1a5276;
+}
+
+.product-price {
+  font-size: 0.9rem;
+  color: #27ae60;
+  font-weight: 600;
+}
+
+button {
+  padding: 7px 14px;
+  background: #2980b9;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+button:hover {
+  background: #1a5276;
+}
+
+#cart-list {
+  list-style: none;
+  margin-bottom: 16px;
+}
+
+#cart-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #d6eaf8;
+  font-size: 0.9rem;
+}
+
+.empty-msg {
+  color: #aaa;
+  text-align: center;
+  padding: 20px 0;
+  border-bottom: none !important;
+}
+
+.cart-item-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.cart-item-info strong {
+  color: #1a5276;
+}
+
+.cart-item-info span {
+  font-size: 0.78rem;
+  color: #27ae60;
+  margin-top: 2px;
+}
+
+.remove-btn {
+  padding: 5px 10px;
+  background: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  width: auto;
+}
+
+.remove-btn:hover {
+  background: #c0392b;
+}
+
+.total-box {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 12px;
+  border-top: 2px solid #2980b9;
+  font-size: 1rem;
+  font-weight: 700;
+  background: #d6eaf8;
+  border-radius: 6px;
+  color: #1a5276;
+}

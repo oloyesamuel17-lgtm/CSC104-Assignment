@@ -1,0 +1,151 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #eaf4fb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.quiz-box {
+  background: white;
+  border-radius: 10px;
+  padding: 36px 30px;
+  max-width: 560px;
+  width: 100%;
+  border: 1px solid #aed6f1;
+}
+
+h1 {
+  font-size: 1.4rem;
+  color: #1a5276;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+#question-number {
+  font-size: 0.85rem;
+  color: #888;
+  margin-bottom: 10px;
+}
+
+#question-text {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+#options-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.option-btn {
+  padding: 12px 16px;
+  background: #f0f8ff;
+  border: 1.5px solid #aed6f1;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  text-align: left;
+  color: #1a5276;
+  width: 100%;
+}
+
+.option-btn:hover {
+  background: #d6eaf8;
+}
+
+.option-btn.correct {
+  background: #d4efdf;
+  border-color: #27ae60;
+  color: #1e8449;
+}
+
+.option-btn.wrong {
+  background: #fadbd8;
+  border-color: #e74c3c;
+  color: #c0392b;
+}
+
+.option-btn:disabled {
+  cursor: not-allowed;
+}
+
+#feedback {
+  font-size: 0.9rem;
+  font-weight: 600;
+  min-height: 24px;
+  margin-bottom: 16px;
+}
+
+#feedback.correct {
+  color: #27ae60;
+}
+
+#feedback.wrong {
+  color: #e74c3c;
+}
+
+#next-btn {
+  padding: 10px 20px;
+  background: #2980b9;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  width: 100%;
+}
+
+#next-btn:hover {
+  background: #1a5276;
+}
+
+#result-section {
+  text-align: center;
+}
+
+#result-section h2 {
+  font-size: 1.4rem;
+  color: #1a5276;
+  margin-bottom: 16px;
+}
+
+#score-text {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+#grade-text {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 24px;
+}
+
+#result-section button {
+  padding: 10px 24px;
+  background: #2980b9;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+#result-section button:hover {
+  background: #1a5276;
+}

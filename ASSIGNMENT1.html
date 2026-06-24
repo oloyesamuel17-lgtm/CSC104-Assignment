@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Library Management System</title>
+  <link rel="stylesheet" href="ASSIGNMENT1.css" />
+</head>
+<body>
+
+  <h1>UNIVERSITY OF LAGOS LIBRARY</h1>
+  <p class="subtitle">Add, borrow, and return books</p>
+
+  <div class="container">
+
+   
+    <div class="card">
+      <h2>Add a New Book</h2>
+      <input type="text" id="title" placeholder="Book title" />
+      <input type="text" id="author" placeholder="Author name" />
+      <input type="number" id="year" placeholder="Year published" />
+      <button class="btn-add" onclick="addBook()">Add Book</button>
+      <div id="add-msg" class="msg"></div>
+    </div>
+
+
+    <div class="card">
+      <h2>Borrow / Return a Book</h2>
+
+      <input type="text" id="borrow-title" placeholder="Enter book title to borrow" />
+      <button class="btn-borrow" onclick="borrowBook()">Borrow Book</button>
+      <div id="borrow-msg" class="msg"></div>
+
+      <br />
+
+      <input type="text" id="return-title" placeholder="Enter book title to return" />
+      <button class="btn-return" onclick="returnBook()">Return Book</button>
+      <div id="return-msg" class="msg"></div>
+    </div>
+
+    
+    <div class="card full-width">
+      <h2>All Books in the Library</h2>
+      <ul id="book-list">
+        <li class="empty-msg">No books added yet.</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <script src="ASSIGNMENT1.js"></script>
+</body>
+</html>
